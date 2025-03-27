@@ -1,2 +1,2 @@
 ## Лабораторная 1
-aboutme.html
+https://windnightsky.github.io/IP/2/aboutme.html
